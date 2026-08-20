@@ -1,0 +1,15 @@
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# Local render and inspection artifacts
+tmp/
+.DS_Store
+
+# Generated PDFs are tracked only from the final output location.
+*.pdf
+!output/pdf/Vijay-Singh-Resume.pdf
