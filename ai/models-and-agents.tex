@@ -1,0 +1,50 @@
+% Independent AI work. Shared by the frontend and full-stack versions.
+\cvsection{Independent AI Work}
+
+\begin{cventries}
+
+%---------------------------------------------------------
+  \cventry
+    {An iPad and web notebook that reads your handwriting and answers in it}
+    {Glyph Notebook (PyTorch, Rust, Swift, TypeScript)}
+    {Independent}
+    {Nov 2026 - Present}
+    {
+      \begin{cvitems}
+        \item {Trained a handwriting reader for notes, maths and code. It gets 5.8\% of characters wrong on 669 held-out lines; Apple Vision gets 13.8\% wrong on the same lines.}
+        \item {Added 246 other writers to its training data, which cut the error on 47 writers it had never seen from 16.6\% to 8.0\%.}
+        \item {Fine-tuned it for graduate maths. Error on 17 held-out formulas fell from 28.9\% to 10.4\%, with no measurable loss on everyday notes.}
+        \item {Trained a small transformer that labels the parts of a PDF page. It passes 176 of 197 content checks; my hand-written rules pass 90.}
+        \item {Wrote a PDF engine in Rust that recovers a page's layout, so you can open space for a note between two sentences.}
+      \end{cvitems}
+    }
+
+%---------------------------------------------------------
+  \cventry
+    {The system around the LLM that teaches in the notebook}
+    {Tutor Agent Harness (Rust, TypeScript, Cloudflare Workers)}
+    {Independent}
+    {Dec 2026 - Present}
+    {
+      \begin{cvitems}
+        \item {Built the lesson format, the checker that sends a faulty lesson back to the model, and the runtime that plays it as the learner draws.}
+        \item {Built simulated learners to test each lesson. They exposed repeated lines in 20 lessons that had passed earlier checks; a runtime fix brought repeats to zero in a six-lesson trial.}
+        \item {Built the LLM gateway, with provider fallback, prompt caching, device tokens and per-device spend caps.}
+      \end{cvitems}
+    }
+
+%---------------------------------------------------------
+  \cventry
+    {A model that writes text in any font, stroke by stroke, as a hand would}
+    {\href{https://github.com/vijayksingh/lekhak-gpt}{LekhakGPT} (PyTorch, Rust, WebAssembly, WebGPU, Swift)}
+    {Independent, open source}
+    {Nov 2026 - Dec 2026}
+    {
+      \begin{cvitems}
+        \item {Trained a transformer of about 10M weights and tested it on 48 handwriting fonts it had never seen. Live demo: \href{https://write.craftingui.com}{write.craftingui.com}.}
+        \item {Packaged it as a 20 MB model with one Rust core for browsers, iOS and macOS. WebGPU runs it about 2.5 times as fast as the CPU.}
+      \end{cvitems}
+    }
+
+%---------------------------------------------------------
+\end{cventries}

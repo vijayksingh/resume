@@ -13,3 +13,5 @@ tmp/
 # Generated PDFs are tracked only from the final output location.
 *.pdf
 !output/pdf/Vijay-Singh-Resume.pdf
+!output/pdf/Vijay-Singh-Frontend-AI.pdf
+!output/pdf/Vijay-Singh-Fullstack-AI.pdf
